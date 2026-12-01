@@ -1,0 +1,6 @@
+# 把一个插件行插进 profile 的 roster。
+# 用法：作为 profile 的 bundle 层（package.json 的 dsh.bundle.patch），
+# 或在 profile 的 cordis.patch.yml 末尾追加同样的 `- insert:` 段。
+- insert:
+    - id: skill-rail
+      name: 'dsh-skill-rail'

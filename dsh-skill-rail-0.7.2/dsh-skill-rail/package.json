@@ -1,0 +1,38 @@
+{
+  "name": "dsh-skill-rail",
+  "version": "0.7.2",
+  "private": true,
+  "description": "左栏「技能中心」：sidebar.panellist 入口 + main 主面板；技能按 ~/.dsh、~/.agents 与项目技能根分组展示为卡片矩阵，右上角胶囊开关启停模型调用，⋮ 菜单可打开文件夹/卸载，⬆ 上传技能支持 zip 与中文显示名，点卡片预览 SKILL.md 并按 /技能名 投用到会话。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "scripts",
+    "cordis.patch.yml",
+    "README.md",
+    "移植说明.md"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skill",
+    "skills",
+    "sidebar"
+  ],
+  "license": "MIT"
+}
